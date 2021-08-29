@@ -1,1 +1,1 @@
-Welcome to the daily wiki!
+https://getbootstrap.com/docs/4.4/components/media-object/
